@@ -2,6 +2,10 @@
 
 ---
 
+[![GitHub Roast 评分卡](https://ghfind.com/api/card/mini/latedreamxd?theme=dark&lang=zh)](https://ghfind.com/u/latedreamxd?ref=badge)
+
+---
+
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-352%20hrs%2039%20mins-blue?style=flat)
 
